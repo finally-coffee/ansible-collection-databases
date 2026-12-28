@@ -4,10 +4,11 @@ postgresql_version: >-2
   {{ postgresql_versions[postgresql_major_version | string] }}
 postgresql_major_version: 16
 postgresql_versions:
-  "18": "18.4"
-  "17": "17.10"
-  "16": "16.14"
-  "15": "15.18"
+  "19": "19.0"
+  "18": "18.7"
+  "17": "17.12"
+  "16": "16.16"
+  "15": "15.20"
   "14": "14.23"
   "13": "13.23"
 
